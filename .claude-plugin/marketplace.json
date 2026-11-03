@@ -1,0 +1,17 @@
+{
+  "name": "vergabemeister",
+  "owner": {
+    "name": "KI Katapult",
+    "email": "info@vergabemeister.de"
+  },
+  "metadata": {
+    "description": "VergabeMeister: Ausschreibungen finden, prüfen und Angebote vorbereiten, im eigenen KI-Host."
+  },
+  "plugins": [
+    {
+      "name": "vergabemeister",
+      "source": "./plugins/vergabemeister",
+      "description": "Öffentliche Ausschreibungen finden, prüfen und das Angebot vorbereiten, mit VergabeMeister als MCP-Server."
+    }
+  ]
+}
