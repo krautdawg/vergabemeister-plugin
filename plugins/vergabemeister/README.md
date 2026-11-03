@@ -12,6 +12,8 @@ Skills and the MCP server connection for Claude Code, Claude.ai and Codex.
 | `submission-check`        | check what still stands between a case and submission                    |
 | `profile-from-website`    | draft the company profile from the website                               |
 | `fetch-vergabeunterlagen` | get the tender documents into a case, or upload them with provenance     |
+| `fill-forms`              | fill the EEE (ESPD) and the buyer's Formblätter from the company profile |
+| `track-procedure`         | bring a case up to date after Bieterfragen, new documents or changes     |
 
 ## Install
 
