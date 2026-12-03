@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "vergabemeister",
+  "displayName": "VergabeMeister",
+  "description": "Bid assistant for German public tenders: find and qualify tenders, record requirements and deadlines, fill the forms and check the submission.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find open IT service tenders in Berlin.",
+    "Where does my bid case stand, and what is still missing?",
+    "Which requirements and deadlines are recorded for my case?"
+  ],
+  "author": { "name": "Tim Eiko Neunzig", "url": "https://vergabemeister.de" },
+  "homepage": "https://vergabemeister.de",
+  "repository": "https://github.com/krautdawg/vergabemeister-plugin",
+  "license": "MIT",
+  "keywords": ["vergabe", "ausschreibung", "public-procurement", "tender", "mcp"]
+}

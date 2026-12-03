@@ -26,6 +26,14 @@ Claude Code:
 
 Then run `/mcp`, pick `vergabemeister` and sign in with your VergabeMeister account. No account yet: https://app.vergabemeister.de/signup
 
+Google Antigravity (`agy`):
+
+```
+agy plugin install https://github.com/krautdawg/vergabemeister-plugin/tree/main/antigravity/vergabemeister
+```
+
+Then `/plugin`, expand `vergabemeister` and choose Sign in.
+
 Claude.ai, ChatGPT and Codex: add `https://mcp.vergabemeister.de/mcp` as a custom connector or MCP server. The skills come along as MCP prompts.
 
 Local development: the plugin points at the live server. To test against your own stack, add a second server with `claude mcp add --transport http vergabemeister-local http://127.0.0.1:4100/mcp`.

@@ -2,6 +2,12 @@
   "name": "vergabemeister",
   "version": "0.1.0",
   "description": "Bid assistant for German public procurement: find and qualify tenders, extract requirements and deadlines, outline the bid, check the submission. Your own model does the reading; VergabeMeister holds the data with audit and undo.",
-  "author": { "name": "KI Katapult", "email": "info@vergabemeister.de" },
-  "keywords": ["vergabe", "ausschreibung", "public-procurement", "tender", "mcp"]
+  "author": {
+    "name": "KI Katapult",
+    "email": "info@vergabemeister.de"
+  },
+  "keywords": ["vergabe", "ausschreibung", "public-procurement", "tender", "mcp"],
+  "license": "MIT",
+  "homepage": "https://vergabemeister.de",
+  "repository": "https://github.com/krautdawg/vergabemeister-plugin"
 }
