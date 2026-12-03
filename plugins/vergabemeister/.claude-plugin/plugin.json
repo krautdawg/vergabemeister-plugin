@@ -9,5 +9,6 @@
   "keywords": ["vergabe", "ausschreibung", "public-procurement", "tender", "mcp"],
   "license": "MIT",
   "homepage": "https://vergabemeister.de",
-  "repository": "https://github.com/krautdawg/vergabemeister-plugin"
+  "repository": "https://github.com/krautdawg/vergabemeister-plugin",
+  "privacyPolicyUrl": "https://app.vergabemeister.de/legal/datenschutz"
 }

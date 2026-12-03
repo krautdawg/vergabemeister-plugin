@@ -1,6 +1,6 @@
 ---
 name: deadline-pulse
-description: Give the user's daily VergabeMeister pulse: deadlines in the next days, blocked cases, tasks due and new tenders worth a look. Use when the user asks what needs attention today, for a status of their bids, or starts the day.
+description: "Give the user's daily VergabeMeister pulse: deadlines in the next days, blocked cases, tasks due and new tenders worth a look. Use when the user asks what needs attention today, for a status of their bids, or starts the day."
 ---
 
 # Deadline pulse
