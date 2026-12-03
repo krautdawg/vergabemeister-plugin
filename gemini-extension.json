@@ -1,0 +1,10 @@
+{
+  "name": "vergabemeister",
+  "version": "1.0.0",
+  "description": "Bid assistant for German public tenders: find and qualify tenders, record requirements and deadlines, fill the forms and check the submission.",
+  "mcpServers": {
+    "vergabemeister": {
+      "httpUrl": "https://mcp.vergabemeister.de/mcp"
+    }
+  }
+}

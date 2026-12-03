@@ -1,6 +1,6 @@
 # VergabeMeister plugin
 
-Skills and the MCP server connection for Claude Code, Claude.ai and Codex.
+Skills and the MCP server connection for Claude Code, Claude.ai, Codex, Google Antigravity, Gemini CLI and Mistral Vibe.
 
 | Skill                     | Use it to                                                                |
 | ------------------------- | ------------------------------------------------------------------------ |
@@ -33,6 +33,24 @@ agy plugin install https://github.com/krautdawg/vergabemeister-plugin/tree/main/
 ```
 
 Then `/plugin`, expand `vergabemeister` and choose Sign in.
+
+Gemini CLI:
+
+```
+gemini extensions install https://github.com/krautdawg/vergabemeister-plugin
+```
+
+Then start `gemini`, run `/mcp auth vergabemeister` and sign in.
+
+Mistral Vibe (no plugin install command yet, so the server and the skills go in separately):
+
+```
+vibe mcp add vergabemeister --url https://mcp.vergabemeister.de/mcp
+git clone https://github.com/krautdawg/vergabemeister-plugin
+mkdir -p ~/.vibe/skills && cp -r vergabemeister-plugin/skills/* ~/.vibe/skills/
+```
+
+`vibe mcp add` opens the browser to sign in.
 
 Claude.ai, ChatGPT and Codex: add `https://mcp.vergabemeister.de/mcp` as a custom connector or MCP server. The skills come along as MCP prompts.
 
