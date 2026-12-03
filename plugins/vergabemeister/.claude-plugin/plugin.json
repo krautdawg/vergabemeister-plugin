@@ -1,5 +1,6 @@
 {
   "name": "vergabemeister",
+  "displayName": "VergabeMeister",
   "version": "0.1.0",
   "description": "Bid assistant for German public procurement: find and qualify tenders, extract requirements and deadlines, outline the bid, check the submission. Your own model does the reading; VergabeMeister holds the data with audit and undo.",
   "author": {
@@ -10,5 +11,8 @@
   "license": "MIT",
   "homepage": "https://vergabemeister.de",
   "repository": "https://github.com/krautdawg/vergabemeister-plugin",
-  "privacyPolicyUrl": "https://app.vergabemeister.de/legal/datenschutz"
+  "privacyPolicyUrl": "https://app.vergabemeister.de/legal/datenschutz",
+  "supportUrl": "https://app.vergabemeister.de/impressum#kontakt",
+  "documentationUrl": "https://github.com/krautdawg/vergabemeister-plugin#readme",
+  "termsOfServiceUrl": "https://app.vergabemeister.de/legal/agb"
 }
