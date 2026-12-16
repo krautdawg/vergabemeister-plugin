@@ -14,7 +14,7 @@ The outline is a working document for the user. VergabeMeister holds the require
    - For each mandatory requirement: the evidence that covers it, or "fehlt".
    - The price sheet and anything the documents prescribe about format, signature or file names.
 3. Mark gaps clearly: missing evidence, unconfirmed deadlines, open questions for the authority.
-4. Deliver it in the user's language as Markdown: in a coding host, write it to a file the user names (default `Angebotsgliederung.md`); in a chat, show it.
+4. Deliver it in the user's language as Markdown: in a coding host, write it to a Markdown file the user names (by default named Angebotsgliederung, with the usual Markdown extension); in a chat, show it.
 5. Offer next steps: `add_task` for each gap (after the user agrees), the `find-partners` skill for gaps a partner could cover, and `submission-check` before the deadline.
 
 ## Rules

@@ -1,6 +1,6 @@
 # VergabeMeister plugin
 
-Skills and the MCP server connection for Claude Code, Claude.ai, Codex, Google Antigravity, Gemini CLI and Mistral Vibe.
+VergabeMeister helps companies bid for public contracts in Germany. It finds and qualifies tenders, records requirements and deadlines with quotes from the documents, outlines the bid and checks what is missing before submission. The plugin brings ten skills and the connection to the VergabeMeister service.
 
 | Skill                     | Use it to                                                                |
 | ------------------------- | ------------------------------------------------------------------------ |
@@ -15,45 +15,10 @@ Skills and the MCP server connection for Claude Code, Claude.ai, Codex, Google A
 | `fill-forms`              | fill the EEE (ESPD) and the buyer's Formblätter from the company profile |
 | `track-procedure`         | bring a case up to date after Bieterfragen, new documents or changes     |
 
-## Install
+## What you need
 
-Claude Code:
+A VergabeMeister account. You sign in with it when you first connect the service.
 
-```
-/plugin marketplace add krautdawg/vergabemeister-plugin
-/plugin install vergabemeister@vergabemeister
-```
+## What stays with you
 
-Then run `/mcp`, pick `vergabemeister` and sign in with your VergabeMeister account. No account yet: https://app.vergabemeister.de/signup
-
-Google Antigravity (`agy`):
-
-```
-agy plugin install https://github.com/krautdawg/vergabemeister-plugin/tree/main/antigravity/vergabemeister
-```
-
-Then `/plugin`, expand `vergabemeister` and choose Sign in.
-
-Gemini CLI:
-
-```
-gemini extensions install https://github.com/krautdawg/vergabemeister-plugin
-```
-
-Then start `gemini`, run `/mcp auth vergabemeister` and sign in.
-
-Mistral Vibe (no plugin install command yet, so the server and the skills go in separately):
-
-```
-vibe mcp add vergabemeister --url https://mcp.vergabemeister.de/mcp
-git clone https://github.com/krautdawg/vergabemeister-plugin
-mkdir -p ~/.vibe/skills && cp -r vergabemeister-plugin/skills/* ~/.vibe/skills/
-```
-
-`vibe mcp add` opens the browser to sign in.
-
-Claude.ai, ChatGPT and Codex: add `https://mcp.vergabemeister.de/mcp` as a custom connector or MCP server. The skills come along as MCP prompts.
-
-Local development: the plugin points at the live server. To test against your own stack, add a second server with `claude mcp add --transport http vergabemeister-local http://127.0.0.1:4100/mcp`.
-
-
+Your own model reads the documents. VergabeMeister stores the case data, records every change and lets you undo it. Go/No-Go, signing and submitting the bid are always your decisions: the plugin never sends a bid to a buyer's portal.
