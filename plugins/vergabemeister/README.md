@@ -7,7 +7,7 @@ VergabeMeister helps companies bid for public contracts in Germany. It finds and
 | `qualify-tender`          | check whether a tender fits and get a bid, watch or skip recommendation  |
 | `extract-requirements`    | record requirements and deadlines from the tender documents, with quotes |
 | `draft-bid-outline`       | outline the bid from the requirements, award criteria and evidence       |
-| `find-partners`           | find gaps a partner could close and describe the partner                 |
+| `find-partners`           | find gaps a partner could close and companies that won similar tenders   |
 | `deadline-pulse`          | see what needs attention today                                           |
 | `submission-check`        | check what still stands between a case and submission                    |
 | `profile-from-website`    | draft the company profile from the website                               |
