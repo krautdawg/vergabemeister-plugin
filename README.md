@@ -1,48 +1,60 @@
-# VergabeMeister plugin
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-compact-dark.png">
+  <source media="(max-width: 600px)" srcset="assets/banner-compact-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img alt="VergabeMeister: Öffentliche Aufträge finden. Vollständig abgeben. Plugin für Claude, ChatGPT, Codex und Gemini." src="assets/banner-light.png">
+</picture>
 
-Skills and the MCP server connection for Claude Code, Claude.ai, Codex, Google Antigravity, Gemini CLI and Mistral Vibe.
+# VergabeMeister: KI-Assistent für öffentliche Ausschreibungen
 
-| Skill                     | Use it to                                                                |
-| ------------------------- | ------------------------------------------------------------------------ |
-| `qualify-tender`          | check whether a tender fits and get a bid, watch or skip recommendation  |
-| `extract-requirements`    | record requirements and deadlines from the tender documents, with quotes |
-| `draft-bid-outline`       | outline the bid from the requirements, award criteria and evidence       |
-| `find-partners`           | find gaps a partner could close and companies that won similar tenders   |
-| `deadline-pulse`          | see what needs attention today                                           |
-| `submission-check`        | check what still stands between a case and submission                    |
-| `profile-from-website`    | draft the company profile from the website                               |
-| `fetch-vergabeunterlagen` | get the tender documents into a case, or upload them with provenance     |
-| `fill-forms`              | fill the EEE (ESPD) and the buyer's Formblätter from the company profile |
-| `track-procedure`         | bring a case up to date after Bieterfragen, new documents or changes     |
+**VergabeMeister** findet öffentliche Ausschreibungen aus Deutschland und der EU, prüft, ob ein Auftrag zu Ihrem Unternehmen passt, und bereitet das Angebot vollständig vor: Anforderungen, Fristen, Nachweise, Formblätter und die EEE (ESPD). Das Plugin bringt VergabeMeister in Ihren KI-Assistenten: Claude Code, Claude, ChatGPT, Codex, Gemini CLI und Google Antigravity.
 
-## Install
+[Website](https://vergabemeister.de) · [Konto anlegen](https://app.vergabemeister.de/signup) · [Preise](https://app.vergabemeister.de/legal/preise) · [Im Claude-Verzeichnis](https://claude.ai/plugins/id/e9e714f9-db7f-4d12-94fd-753b25d8b948%40anthropic-plugin-directory) · [English](#english)
 
-Claude Code:
+## Anleitung in 100 Sekunden
+
+https://github.com/user-attachments/assets/16f6f033-42a7-45c3-abb6-d780761ca21b
+
+Live aufgenommen in Claude Code mit einem Demo-Konto. Wartezeiten sind im Zeitraffer.
+
+1. **0:05** Plugin hinzufügen
+2. **0:17** Mit dem VergabeMeister-Konto anmelden
+3. **0:42** Passende Aufträge finden
+4. **1:09** Passt der Auftrag zu uns? Empfehlung mit Zitaten aus der Bekanntmachung
+
+## In zwei Minuten startklar
+
+Sie brauchen ein [VergabeMeister-Konto](https://app.vergabemeister.de/signup). Bei der ersten Verbindung melden Sie sich damit an.
+
+**Claude Code**
 
 ```
-/plugin marketplace add krautdawg/vergabemeister-plugin
-/plugin install vergabemeister@vergabemeister
+/plugin install vergabemeister --marketplace krautdawg/vergabemeister-plugin
 ```
 
-Then run `/mcp`, pick `vergabemeister` and sign in with your VergabeMeister account. No account yet: https://app.vergabemeister.de/signup
+Dann `/mcp` öffnen, `vergabemeister` wählen und **Authenticate**. Ältere Versionen von Claude Code brauchen zwei Befehle: `/plugin marketplace add krautdawg/vergabemeister-plugin`, dann `/plugin install vergabemeister@vergabemeister`.
 
-Google Antigravity (`agy`):
+**Claude und Cowork:** VergabeMeister im [Plugin-Verzeichnis](https://claude.ai/plugins/id/e9e714f9-db7f-4d12-94fd-753b25d8b948%40anthropic-plugin-directory) öffnen und **Hinzufügen** wählen.
 
-```
-agy plugin install https://github.com/krautdawg/vergabemeister-plugin/tree/main/antigravity/vergabemeister
-```
+**ChatGPT und Codex:** `https://mcp.vergabemeister.de/mcp` als eigenen Connector oder MCP-Server hinzufügen. Die Skills kommen als MCP-Prompts mit.
 
-Then `/plugin`, expand `vergabemeister` and choose Sign in.
-
-Gemini CLI:
+**Gemini CLI**
 
 ```
 gemini extensions install https://github.com/krautdawg/vergabemeister-plugin
 ```
 
-Then start `gemini`, run `/mcp auth vergabemeister` and sign in.
+Dann `gemini` starten und `/mcp auth vergabemeister` ausführen.
 
-Mistral Vibe (no plugin install command yet, so the server and the skills go in separately):
+**Google Antigravity (`agy`)**
+
+```
+agy plugin install https://github.com/krautdawg/vergabemeister-plugin/tree/main/antigravity/vergabemeister
+```
+
+Dann `/plugin`, `vergabemeister` aufklappen und **Sign in** wählen.
+
+**Mistral Vibe** (noch ohne Plugin-Befehl, daher Server und Skills getrennt):
 
 ```
 vibe mcp add vergabemeister --url https://mcp.vergabemeister.de/mcp
@@ -50,10 +62,62 @@ git clone https://github.com/krautdawg/vergabemeister-plugin
 mkdir -p ~/.vibe/skills && cp -r vergabemeister-plugin/skills/* ~/.vibe/skills/
 ```
 
-`vibe mcp add` opens the browser to sign in.
+## Was das Plugin für Sie tut
 
-Claude.ai, ChatGPT and Codex: add `https://mcp.vergabemeister.de/mcp` as a custom connector or MCP server. The skills come along as MCP prompts.
+Fragen Sie mit Ihren eigenen Worten, zum Beispiel: „Welche offenen IT-Ausschreibungen in Berlin passen zu uns?“ oder „Was fehlt noch bis zur Abgabe?“ Der Assistent wählt den passenden Skill.
 
-Local development: the plugin points at the live server. To test against your own stack, add a second server with `claude mcp add --transport http vergabemeister-local http://127.0.0.1:4100/mcp`.
+| Skill                     | Wofür                                                                         |
+| ------------------------- | ----------------------------------------------------------------------------- |
+| `qualify-tender`          | prüfen, ob ein Auftrag passt: bieten, beobachten oder auslassen               |
+| `fetch-vergabeunterlagen` | die Vergabeunterlagen in den Fall holen oder mit Herkunft hochladen           |
+| `extract-requirements`    | Anforderungen und Fristen aus den Unterlagen erfassen, jeweils mit Fundstelle |
+| `draft-bid-outline`       | die Angebotsgliederung aus Anforderungen, Zuschlagskriterien und Nachweisen   |
+| `fill-forms`              | EEE (ESPD) und Formblätter des Auftraggebers aus dem Firmenprofil ausfüllen   |
+| `submission-check`        | prüfen, was zwischen dem Fall und der Abgabe noch fehlt                       |
+| `track-procedure`         | den Fall nach Bieterfragen, neuen Unterlagen oder Änderungen aktualisieren    |
+| `find-partners`           | Lücken finden, die ein Partner schließt, und Firmen mit ähnlichen Zuschlägen  |
+| `deadline-pulse`          | sehen, was heute ansteht                                                      |
+| `profile-from-website`    | das Firmenprofil aus der eigenen Website entwerfen                            |
 
+Ausschreibungen nach Branche auf vergabemeister.de: [IT-Dienstleistungen](https://vergabemeister.de/ausschreibungen/it-dienstleistungen/) · [Beratung](https://vergabemeister.de/ausschreibungen/beratung/) · [Bau](https://vergabemeister.de/ausschreibungen/bau/) · [Facility Management](https://vergabemeister.de/ausschreibungen/facility-management/) · [Gebäudereinigung](https://vergabemeister.de/ausschreibungen/gebaeudereinigung/) · [Garten- und Landschaftsbau](https://vergabemeister.de/ausschreibungen/garten-und-landschaftsbau/) · [Sicherheitsdienste](https://vergabemeister.de/ausschreibungen/sicherheitsdienste/) · [Catering](https://vergabemeister.de/ausschreibungen/catering/)
+
+## So arbeitet VergabeMeister
+
+- **Ihr KI-Assistent liest, VergabeMeister hält die Daten.** Das Lesen der Unterlagen übernimmt das Modell, das Sie ohnehin nutzen. VergabeMeister speichert Ausschreibungen, Fälle, Anforderungen, Fristen und Nachweise.
+- **Jede Änderung ist protokolliert und lässt sich rückgängig machen.** Wichtige Schritte fragt VergabeMeister vorher bei Ihnen nach.
+- **Belegt statt geraten.** Anforderungen und Empfehlungen zitieren die Bekanntmachung oder die Unterlagen wörtlich, mit Fundstelle.
+- **Sie entscheiden und geben ab.** VergabeMeister sendet kein Angebot an ein Vergabeportal. Die Abgabe bleibt bei Ihnen.
+
+## Häufige Fragen
+
+**Was ist VergabeMeister?**
+Ein Werkzeug für Unternehmen, die sich um öffentliche Aufträge bewerben. Es sammelt deutsche und EU-Ausschreibungen von Bund, Ländern und Kommunen, täglich aktualisiert, und führt für jedes Angebot einen Fall mit Anforderungen, Fristen, Aufgaben, Nachweisen, Unterlagen und Formblättern. Sie arbeiten damit in der Web-App oder über Ihren KI-Assistenten.
+
+**Mit welchen KI-Assistenten funktioniert das Plugin?**
+Mit Claude Code, Claude und Cowork, ChatGPT, Codex, Gemini CLI, Google Antigravity und Mistral Vibe. Alle verbinden sich mit demselben VergabeMeister-Server unter `https://mcp.vergabemeister.de/mcp`.
+
+**Gibt VergabeMeister das Angebot für mich ab?**
+Nein. VergabeMeister bereitet vor und prüft die Vollständigkeit. Ob Sie bieten, entscheiden Sie. Unterschreiben und abgeben im Vergabeportal tun Sie selbst.
+
+**Woher weiß der Assistent, ob ein Auftrag zu uns passt?**
+Aus Ihrem Firmenprofil und Eignungsprofil: Leistungen, CPV-Codes, Regionen, Größe, Referenzen und Zertifikate. Je vollständiger das Profil, desto genauer die Prüfung. Fakten zu Ihrem Unternehmen kommen von Ihnen, nie aus einer Vermutung.
+
+**Was kostet VergabeMeister?**
+Die aktuellen Tarife stehen auf der [Preisseite](https://app.vergabemeister.de/legal/preise).
+
+**Was passiert mit unseren Daten?**
+VergabeMeister schließt mit Kunden einen [Auftragsverarbeitungsvertrag](https://app.vergabemeister.de/legal/avv). Details stehen in der [Datenschutzerklärung](https://app.vergabemeister.de/legal/datenschutz).
+
+**Gibt VergabeMeister Rechtsberatung oder sagt voraus, wer gewinnt?**
+Nein, beides nicht.
+
+## English
+
+VergabeMeister is a bid assistant for German and EU public procurement. It finds public tenders, checks whether a tender fits your company, records requirements and deadlines with verbatim quotes, fills the ESPD and the buyer's forms from your company profile, and checks what is missing before submission. Your own AI assistant does the reading; VergabeMeister holds the data with an audit log and undo. It never submits a bid for you.
+
+Install in Claude Code with `/plugin install vergabemeister --marketplace krautdawg/vergabemeister-plugin`, then sign in through `/mcp`. Other hosts: see [the install section above](#in-zwei-minuten-startklar). You need a [VergabeMeister account](https://app.vergabemeister.de/signup).
+
+## Über
+
+VergabeMeister ist ein Produkt von [KI Katapult](https://ki-katapult.de). Fragen und Hilfe: [info@vergabemeister.de](mailto:info@vergabemeister.de) · [Impressum](https://app.vergabemeister.de/impressum) · [AGB](https://app.vergabemeister.de/legal/agb). Das Plugin steht unter der [MIT-Lizenz](LICENSE).
 

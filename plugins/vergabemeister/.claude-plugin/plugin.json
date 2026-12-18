@@ -1,7 +1,7 @@
 {
   "name": "vergabemeister",
   "displayName": "VergabeMeister",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Bid assistant for German public procurement: find and qualify tenders, extract requirements and deadlines, outline the bid, check the submission. Your own model does the reading; VergabeMeister holds the data with audit and undo.",
   "author": {
     "name": "KI Katapult",
