@@ -11,16 +11,27 @@
 
 [Website](https://vergabemeister.de) · [Konto anlegen](https://app.vergabemeister.de/signup) · [Preise](https://app.vergabemeister.de/legal/preise) · [Im Claude-Verzeichnis](https://claude.ai/plugins/id/e9e714f9-db7f-4d12-94fd-753b25d8b948%40anthropic-plugin-directory) · [English](#english)
 
-## Anleitung in 100 Sekunden
+## Anleitung in zwei Minuten
 
-https://github.com/user-attachments/assets/16f6f033-42a7-45c3-abb6-d780761ca21b
+Live aufgenommen mit einem Demo-Konto, einmal in Claude Code und einmal in Codex. Wartezeiten sind im Zeitraffer.
 
-Live aufgenommen in Claude Code mit einem Demo-Konto. Wartezeiten sind im Zeitraffer.
+### In Claude Code
+
+https://github.com/user-attachments/assets/edadcafb-7b1a-4a9c-b51b-6fa6dd501a85
 
 1. **0:05** Plugin hinzufügen
 2. **0:17** Mit dem VergabeMeister-Konto anmelden
 3. **0:42** Passende Aufträge finden
 4. **1:09** Passt der Auftrag zu uns? Empfehlung mit Zitaten aus der Bekanntmachung
+
+### In Codex
+
+https://github.com/user-attachments/assets/feb2bc17-3bc6-4645-b19d-5001563bfc7b
+
+1. **0:05** Plugin hinzufügen
+2. **0:20** Mit dem VergabeMeister-Konto anmelden
+3. **0:48** Passende Aufträge finden, Codex fragt vor dem Speichern
+4. **1:25** Passt der Auftrag zu uns? Empfehlung mit Prüffeldern und Frist
 
 ## In zwei Minuten startklar
 
@@ -36,7 +47,17 @@ Dann `/mcp` öffnen, `vergabemeister` wählen und **Authenticate**. Ältere Vers
 
 **Claude und Cowork:** VergabeMeister im [Plugin-Verzeichnis](https://claude.ai/plugins/id/e9e714f9-db7f-4d12-94fd-753b25d8b948%40anthropic-plugin-directory) öffnen und **Hinzufügen** wählen.
 
-**ChatGPT und Codex:** `https://mcp.vergabemeister.de/mcp` als eigenen Connector oder MCP-Server hinzufügen. Die Skills kommen als MCP-Prompts mit.
+**Codex**
+
+```
+codex plugin marketplace add krautdawg/vergabemeister-plugin
+codex plugin add vergabemeister@vergabemeister
+codex mcp login vergabemeister
+```
+
+Der letzte Befehl öffnet die Anmeldung im Browser. Danach `codex` starten.
+
+**ChatGPT:** `https://mcp.vergabemeister.de/mcp` als eigenen Connector hinzufügen. Die Skills kommen als MCP-Prompts mit.
 
 **Gemini CLI**
 
