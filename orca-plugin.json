@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "vergabemeister",
+  "name": "VergabeMeister",
+  "version": "1.0.0",
+  "execution": "declarative",
+  "description": "Bid assistant for German public tenders: find and qualify tenders, record requirements and deadlines, fill the forms and check the submission. Needs a VergabeMeister account.",
+  "author": { "name": "KI Katapult", "url": "https://ki-katapult.de" },
+  "homepage": "https://vergabemeister.de",
+  "repository": "https://github.com/krautdawg/vergabemeister-plugin",
+  "license": "MIT",
+  "icon": "plugins/vergabemeister/.claude-plugin/icon.png",
+  "engines": { "orca": ">=1.4.276" },
+  "contributes": {
+    "mcpServers": [{ "name": "vergabemeister", "url": "https://mcp.vergabemeister.de/mcp" }]
+  }
+}

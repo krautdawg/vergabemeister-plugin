@@ -75,6 +75,8 @@ agy plugin install https://github.com/krautdawg/vergabemeister-plugin/tree/main/
 
 Dann `/plugin`, `vergabemeister` aufklappen und **Sign in** wählen.
 
+**Orca** (ab 1.4.276): **Settings → Plugins** öffnen, nach `VergabeMeister` suchen und installieren. Dann unter **Settings → MCP servers → From plugins** anmelden. Orca gibt den Server an die Agenten weiter, die es startet.
+
 **Mistral Vibe** (noch ohne Plugin-Befehl, daher Server und Skills getrennt):
 
 ```
@@ -115,7 +117,7 @@ Ausschreibungen nach Branche auf vergabemeister.de: [IT-Dienstleistungen](https:
 Ein Werkzeug für Unternehmen, die sich um öffentliche Aufträge bewerben. Es sammelt deutsche und EU-Ausschreibungen von Bund, Ländern und Kommunen, täglich aktualisiert, und führt für jedes Angebot einen Fall mit Anforderungen, Fristen, Aufgaben, Nachweisen, Unterlagen und Formblättern. Sie arbeiten damit in der Web-App oder über Ihren KI-Assistenten.
 
 **Mit welchen KI-Assistenten funktioniert das Plugin?**
-Mit Claude Code, Claude und Cowork, ChatGPT, Codex, Gemini CLI, Google Antigravity und Mistral Vibe. Alle verbinden sich mit demselben VergabeMeister-Server unter `https://mcp.vergabemeister.de/mcp`.
+Mit Claude Code, Claude und Cowork, ChatGPT, Codex, Gemini CLI, Google Antigravity, Orca und Mistral Vibe. Alle verbinden sich mit demselben VergabeMeister-Server unter `https://mcp.vergabemeister.de/mcp`.
 
 **Gibt VergabeMeister das Angebot für mich ab?**
 Nein. VergabeMeister bereitet vor und prüft die Vollständigkeit. Ob Sie bieten, entscheiden Sie. Unterschreiben und abgeben im Vergabeportal tun Sie selbst.
