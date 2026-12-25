@@ -7,7 +7,7 @@
 
 # VergabeMeister: KI-Assistent für öffentliche Ausschreibungen
 
-**VergabeMeister** findet öffentliche Ausschreibungen aus Deutschland und der EU, prüft, ob ein Auftrag zu Ihrem Unternehmen passt, und bereitet das Angebot vollständig vor: Anforderungen, Fristen, Nachweise, Formblätter und die EEE (ESPD). Das Plugin bringt VergabeMeister in Ihren KI-Assistenten: Claude Code, Claude, ChatGPT, Codex, Gemini CLI und Google Antigravity.
+**VergabeMeister** findet öffentliche Ausschreibungen aus Deutschland und der EU, prüft, ob ein Auftrag zu Ihrem Unternehmen passt, und bereitet das Angebot vollständig vor: Anforderungen, Fristen, Nachweise, Formblätter und die EEE (ESPD). Das Plugin bringt VergabeMeister in Ihren KI-Assistenten: Claude Code, Claude, ChatGPT, Codex, Gemini CLI, Google Antigravity und Orca.
 
 [Website](https://vergabemeister.de) · [Konto anlegen](https://app.vergabemeister.de/signup) · [Preise](https://app.vergabemeister.de/legal/preise) · [Im Claude-Verzeichnis](https://claude.ai/plugins/id/e9e714f9-db7f-4d12-94fd-753b25d8b948%40anthropic-plugin-directory) · [English](#english)
 
@@ -75,7 +75,9 @@ agy plugin install https://github.com/krautdawg/vergabemeister-plugin/tree/main/
 
 Dann `/plugin`, `vergabemeister` aufklappen und **Sign in** wählen.
 
-**Orca** (ab 1.4.276): **Settings → Plugins** öffnen, nach `VergabeMeister` suchen und installieren. Dann unter **Settings → MCP servers → From plugins** anmelden. Orca gibt den Server an die Agenten weiter, die es startet.
+**Orca** (ab 1.4.276): **Settings → Plugins** öffnen, nach `VergabeMeister` suchen und installieren. Dann unter **Settings → MCP servers → From plugins** anmelden. Orca gibt den Server an die Agenten weiter, die es startet. [Zum Eintrag im Orca-Verzeichnis](https://orca.dev/plugins/krautdawg/vergabemeister-plugin)
+
+![Ein Agent in Orca listet vier offene IT-Ausschreibungen in Berlin mit Auftraggeber, Passungswert, Frist und Begründung](assets/orca-find-tenders.png)
 
 **Mistral Vibe** (noch ohne Plugin-Befehl, daher Server und Skills getrennt):
 
@@ -119,6 +121,9 @@ Ein Werkzeug für Unternehmen, die sich um öffentliche Aufträge bewerben. Es s
 **Mit welchen KI-Assistenten funktioniert das Plugin?**
 Mit Claude Code, Claude und Cowork, ChatGPT, Codex, Gemini CLI, Google Antigravity, Orca und Mistral Vibe. Alle verbinden sich mit demselben VergabeMeister-Server unter `https://mcp.vergabemeister.de/mcp`.
 
+**Wie finde ich öffentliche Ausschreibungen in Orca?**
+VergabeMeister unter **Settings → Plugins** installieren, unter **Settings → MCP servers** anmelden und den Agenten fragen: „Welche offenen IT-Ausschreibungen in Berlin passen zu uns?“ Er nennt passende Ausschreibungen mit Passungswert, Frist und Begründung.
+
 **Gibt VergabeMeister das Angebot für mich ab?**
 Nein. VergabeMeister bereitet vor und prüft die Vollständigkeit. Ob Sie bieten, entscheiden Sie. Unterschreiben und abgeben im Vergabeportal tun Sie selbst.
 
@@ -139,6 +144,14 @@ Nein, beides nicht.
 VergabeMeister is a bid assistant for German and EU public procurement. It finds public tenders, checks whether a tender fits your company, records requirements and deadlines with verbatim quotes, fills the ESPD and the buyer's forms from your company profile, and checks what is missing before submission. Your own AI assistant does the reading; VergabeMeister holds the data with an audit log and undo. It never submits a bid for you.
 
 Install in Claude Code with `/plugin install vergabemeister --marketplace krautdawg/vergabemeister-plugin`, then sign in through `/mcp`. Other hosts: see [the install section above](#in-zwei-minuten-startklar). You need a [VergabeMeister account](https://app.vergabemeister.de/signup).
+
+**How do I search German public tenders in Orca?**
+Open **Settings → Plugins**, search for `VergabeMeister` and install it. Sign in under **Settings → MCP servers → From plugins**. Then ask your agent: "Which open IT tenders in Berlin fit us?" It answers with fit score, deadline and the reason for each match. Needs Orca 1.4.276 or later.
+
+**Can I ask in English?**
+Yes. Tender notices are mostly in German. Your agent explains them in English and quotes the original wording.
+
+![An agent in Orca checks a tender: a table of required proof, each with a quote from the German notice](assets/orca-check-tender.png)
 
 ## Über
 

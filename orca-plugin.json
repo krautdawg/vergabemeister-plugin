@@ -3,14 +3,35 @@
   "manifestVersion": 2,
   "id": "vergabemeister",
   "name": "VergabeMeister",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "execution": "declarative",
-  "description": "Bid assistant for German public tenders: find and qualify tenders, record requirements and deadlines, fill the forms and check the submission. Needs a VergabeMeister account.",
+  "description": "Find German and EU public tenders in Orca. Your agent checks fit, deadlines and requirements with quotes from the notice, then helps prepare the bid. Free plan available, account required.",
   "author": { "name": "KI Katapult", "url": "https://ki-katapult.de" },
   "homepage": "https://vergabemeister.de",
   "repository": "https://github.com/krautdawg/vergabemeister-plugin",
   "license": "MIT",
   "icon": "plugins/vergabemeister/.claude-plugin/icon.png",
+  "cover": {
+    "path": "assets/orca-cover.png",
+    "alt": "VergabeMeister: German public tenders in Orca, with two open Berlin tenders, their deadlines and fit scores"
+  },
+  "screenshots": [
+    {
+      "path": "assets/orca-find-tenders.png",
+      "alt": "An agent in Orca lists four open IT tenders in Berlin with buyer, fit score, deadline and reason",
+      "caption": "Find public tenders that fit your company, with fit score and deadline"
+    },
+    {
+      "path": "assets/orca-check-tender.png",
+      "alt": "An agent in Orca checks a tender: a table of required proof, each with a quote from the German notice",
+      "caption": "Check a tender: what you must prove, quoted word for word from the notice"
+    },
+    {
+      "path": "assets/orca-signed-in.png",
+      "alt": "Orca settings, MCP servers: VergabeMeister is signed in and available to all agents",
+      "caption": "Sign in once under Settings, MCP servers. All your agents can use it"
+    }
+  ],
   "engines": { "orca": ">=1.4.276" },
   "contributes": {
     "mcpServers": [{ "name": "vergabemeister", "url": "https://mcp.vergabemeister.de/mcp" }]
