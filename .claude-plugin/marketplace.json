@@ -11,7 +11,7 @@
     {
       "name": "vergabemeister",
       "source": "./plugins/vergabemeister",
-      "description": "Öffentliche Ausschreibungen finden, prüfen und das Angebot vorbereiten, mit VergabeMeister als MCP-Server."
+      "description": "Öffentliche Ausschreibungen finden, prüfen und das Angebot vorbereiten, mit VergabeMeister als MCP-Server. Its tools change and delete your case data, fetch tender documents from buyer portals and can trigger email to you and your organization; they do not publish, pay, change memberships or submit bids."
     }
   ]
 }

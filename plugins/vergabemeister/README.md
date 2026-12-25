@@ -28,6 +28,15 @@ Ask in your own words, for example "Welche offenen IT-Ausschreibungen in Berlin 
 3. **Quoted, not guessed.** Requirements and recommendations quote the notice or the documents verbatim, with the page.
 4. **You decide and you submit.** The plugin never sends a bid to a buyer's portal.
 
+## What the server's tools can do in your name
+
+- **Change data:** create and change bid cases and their status, requirements, deadlines, tasks, evidence and its links, comments, records of communication, source updates, documents, filled forms, the EEE, submission packages and rules, the company and eligibility profiles, fit grades, saved searches and watches.
+- **Delete or remove:** delete a saved search, stop watching a tender, dismiss a match or take that back, clear or overwrite earlier values, and undo a change, which removes a record that the change created. Changes are logged and most can be undone. Saved fit grades and marking a case submitted or leaving "ready to submit" cannot.
+- **Send:** tools can lead VergabeMeister to email you, the case owner or your organization's admins (search alerts, watched tenders and procedure changes, deadline and evidence reminders, usage warnings). No tool emails buyers or anyone outside.
+- **Fetch from other systems:** fetch a tender's documents from the buyer's portal into your case, and, if you ask, check them daily until the case is closed.
+- **Visibility:** external partners already invited to a case can see it, including its status, requirements and deadlines, and may see its tasks, comments, communication records, documents and evidence. No tool invites anyone or changes roles or memberships.
+- **Not possible:** no tool publishes anything publicly, makes a payment, or sends a bid. Fetching documents, filling forms and generating the EEE count against your plan's monthly allowance, and daily checks against its watch limit.
+
 ## What you need
 
 A VergabeMeister account. You sign in with it when you first connect the service.
