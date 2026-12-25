@@ -3,7 +3,7 @@
   "manifestVersion": 2,
   "id": "vergabemeister",
   "name": "VergabeMeister",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "execution": "declarative",
   "description": "Find German and EU public tenders in Orca. Your agent checks fit, deadlines and requirements with quotes from the notice, then helps prepare the bid. Free plan available, account required.",
   "author": { "name": "KI Katapult", "url": "https://ki-katapult.de" },

@@ -13,7 +13,7 @@
 
 ## Anleitung in zwei Minuten
 
-Live aufgenommen mit einem Demo-Konto, einmal in Claude Code und einmal in Codex. Wartezeiten sind im Zeitraffer.
+Live aufgenommen mit einem Demo-Konto, je einmal in Claude Code, Codex und Orca. Wartezeiten sind im Zeitraffer.
 
 ### In Claude Code
 
@@ -32,6 +32,15 @@ https://github.com/user-attachments/assets/feb2bc17-3bc6-4645-b19d-5001563bfc7b
 2. **0:20** Mit dem VergabeMeister-Konto anmelden
 3. **0:48** Passende Aufträge finden, Codex fragt vor dem Speichern
 4. **1:25** Passt der Auftrag zu uns? Empfehlung mit Prüffeldern und Frist
+
+### In Orca
+
+https://github.com/user-attachments/assets/8b52b21f-2704-47e2-9234-d1de7e875874
+
+1. **0:04** Plugin hinzufügen
+2. **0:20** Mit dem VergabeMeister-Konto anmelden
+3. **0:36** Passende Aufträge finden, mit Frist und Begründung
+4. **0:59** Passt der Auftrag zu uns? Geforderte Nachweise mit Zitat aus der Bekanntmachung
 
 ## In zwei Minuten startklar
 
@@ -146,7 +155,7 @@ VergabeMeister is a bid assistant for German and EU public procurement. It finds
 Install in Claude Code with `/plugin install vergabemeister --marketplace krautdawg/vergabemeister-plugin`, then sign in through `/mcp`. Other hosts: see [the install section above](#in-zwei-minuten-startklar). You need a [VergabeMeister account](https://app.vergabemeister.de/signup).
 
 **How do I search German public tenders in Orca?**
-Open **Settings → Plugins**, search for `VergabeMeister` and install it. Sign in under **Settings → MCP servers → From plugins**. Then ask your agent: "Which open IT tenders in Berlin fit us?" It answers with fit score, deadline and the reason for each match. Needs Orca 1.4.276 or later.
+Open **Settings → Plugins**, search for `VergabeMeister` and install it. Sign in under **Settings → MCP servers → From plugins**. Then ask your agent: "Which open IT tenders in Berlin fit us?" It answers with fit score, deadline and the reason for each match. Needs Orca 1.4.276 or later. [Watch the 90-second video](#in-orca) (German captions).
 
 **Can I ask in English?**
 Yes. Tender notices are mostly in German. Your agent explains them in English and quotes the original wording.
