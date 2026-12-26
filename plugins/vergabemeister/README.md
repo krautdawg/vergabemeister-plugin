@@ -37,6 +37,17 @@ Ask in your own words, for example "Welche offenen IT-Ausschreibungen in Berlin 
 - **Visibility:** external partners already invited to a case can see it, including its status, requirements and deadlines, and may see its tasks, comments, communication records, documents and evidence. No tool invites anyone or changes roles or memberships.
 - **Not possible:** no tool publishes anything publicly, makes a payment, or sends a bid. Fetching documents, filling forms and generating the EEE count against your plan's monthly allowance, and daily checks against its watch limit.
 
+## Set up in OpenClaw
+
+Install the plugin, then add the VergabeMeister server once and sign in:
+
+```
+openclaw mcp set vergabemeister '{"url":"https://mcp.vergabemeister.de/mcp","transport":"streamable-http","auth":"oauth"}'
+openclaw mcp login vergabemeister
+```
+
+The second command prints a link. Open it in your browser on the same computer, sign in with your VergabeMeister account and allow access. If OpenClaw runs on another machine, copy the code from the address your browser ends on and finish with `openclaw mcp login vergabemeister --code <code>`. The sign-in belongs to the whole OpenClaw installation, so by default every agent and everyone who can write to those agents works with this account.
+
 ## What you need
 
 A VergabeMeister account. You sign in with it when you first connect the service.
